@@ -81,3 +81,40 @@ class SutdentComplete implements StudentDetails{
 
 const studentCompleteDetails = new SutdentComplete(101,"ABC","Kathmandu","9800000000","Computing")
 studentCompleteDetails.helloWorld();
+
+
+
+function getFirstElement<T>(items:T[]): T | undefined{
+    return items[0]
+}
+
+const getFirstNumber = getFirstElement<number>([1,3,4,5])
+const getFirstString = getFirstElement<string>(["ram","shyam","hari"])
+const getFirstFlag = getFirstElement<boolean>([true,false])
+
+
+console.log(getFirstNumber,getFirstString,getFirstFlag)
+
+
+function pairElements<T,U>(item1:T,item2:U):[T,U] | undefined{
+return [item1,item2]
+}
+
+console.log(pairElements<number,string>(123,"ABC"))
+
+interface ApiResponse<T>{
+    success:boolean,
+    data:T
+}
+
+
+const apiData: ApiResponse<{}>={
+    success:true,
+    data:{
+    userId:101,
+    name:"Ramesh",
+    email:"ramesh@ramesh.com",
+    }
+}
+
+console.log(apiData.data)
