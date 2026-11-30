@@ -215,3 +215,28 @@ pets.map((animal)=>{
     animal.makeSound()
 })
 
+abstract class Vehicle{
+    constructor(public brand:string){}
+
+    abstract startEngine():void;
+
+    honk():void{
+        console.log(`${this.brand}:beep beep!!`);
+    }
+}
+
+class ElectircCar extends Vehicle{
+    startEngine(): void {
+        console.log(`${this.brand}: battery:ok -> silent motor on`)
+    }
+}
+
+class MotorBike extends Vehicle{
+    startEngine(): void {
+        console.log(`${this.brand}: engine:ok-> broom broom`)
+    }
+}
+
+new ElectircCar("tesla").startEngine();
+new MotorBike("Honda").startEngine();
+new MotorBike("Honda").honk()

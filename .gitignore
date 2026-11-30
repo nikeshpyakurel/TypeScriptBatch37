@@ -1,5 +1,7 @@
 *.d.*
 *.js
 *.js.map
+demo.ts
+Demo.js
 node_modules
 tsconfig.json
