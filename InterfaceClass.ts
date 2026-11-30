@@ -56,3 +56,28 @@ const student1: StudentStatus= {
 
 console.log(student1.id, student1.name)
 student1.helloWorld()
+
+
+class SutdentComplete implements StudentDetails{
+    constructor(
+        public id: number,
+        public name:string,
+        public address:string,
+        public contact:string,
+        public course:string
+    ){}
+    helloWorld(): void {
+        console.log(`
+            id:${this.id}
+            name:${this.name}
+            address:${this.address}
+            contact:${this.contact}
+            course:${this.course}
+            
+            `)
+    }
+}
+
+
+const studentCompleteDetails = new SutdentComplete(101,"ABC","Kathmandu","9800000000","Computing")
+studentCompleteDetails.helloWorld();
